@@ -1,0 +1,45 @@
+{
+  "platform": {
+    "api_url": "http://localhost:3000/api",
+    "socket_url": "http://localhost:3000",
+    "reconnect_attempts": 10,
+    "heartbeat_interval": 30
+  },
+  "training": {
+    "max_concurrent_jobs": 1,
+    "min_tflops_required": 0.5,
+    "auto_accept_jobs": true,
+    "preferred_model_types": ["image_classifier", "linear_regression"],
+    "max_training_hours": 24
+  },
+  "earnings": {
+    "default_rate_per_tflop": 8.0,
+    "currency": "INR",
+    "min_payout_amount": 100.0,
+    "payment_methods": ["bank_transfer", "upi", "platform_credit"]
+  },
+  "gpu": {
+    "monitoring_interval": 10,
+    "temperature_limit": 85,
+    "memory_usage_limit": 0.9,
+    "utilization_threshold": 0.8
+  },
+  "ui": {
+    "theme": "dark",
+    "update_interval": 5,
+    "show_notifications": true,
+    "minimize_to_tray": true
+  },
+  "logging": {
+    "level": "INFO",
+    "max_file_size": "10MB",
+    "backup_count": 5,
+    "log_file": "logs/contributor.log"
+  },
+  "system": {
+    "auto_start": false,
+    "run_as_service": false,
+    "idle_detection": true,
+    "priority_mode": "background"
+  }
+}
